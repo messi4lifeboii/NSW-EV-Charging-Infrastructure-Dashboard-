@@ -1,0 +1,478 @@
+station_id,connection_id,connection_type,power_kw,current_type,quantity,connection_status,speed_tier
+190671,309218,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190671,309219,CHAdeMO,50.0,DC,1,Operational,Rapid
+260774,439011,CCS (Type 2),22.0,Unknown,1,Operational,Fast
+260774,439012,Unknown,,Unknown,8,Operational,Unknown
+267588,455964,Type 2 (Socket Only),22.0,AC (Three-Phase),8,Operational,Fast
+190670,309216,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190670,309217,CHAdeMO,50.0,DC,1,Operational,Rapid
+190678,309230,CCS (Type 2),75.0,DC,1,Operational,Rapid
+190678,309231,CHAdeMO,75.0,DC,1,Operational,Rapid
+190677,309228,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190677,309229,CHAdeMO,50.0,DC,1,Operational,Rapid
+190681,309236,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190681,309237,CHAdeMO,50.0,DC,1,Operational,Rapid
+190682,309238,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190682,309239,CHAdeMO,50.0,DC,1,Operational,Rapid
+190679,309232,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190679,309233,CHAdeMO,50.0,DC,1,Operational,Rapid
+190680,309234,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190680,309235,CHAdeMO,50.0,DC,1,Operational,Rapid
+191959,311812,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191959,311813,CHAdeMO,50.0,DC,1,Operational,Rapid
+274452,475808,CCS (Type 2),50.0,DC,1,Operational,Rapid
+274452,475809,CHAdeMO,50.0,DC,1,Operational,Rapid
+312659,602389,CCS (Type 2),300.0,DC,4,Operational,Ultra-Rapid
+312659,602390,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+113602,160096,CCS (Type 2),120.0,DC,4,Operational,Rapid
+266500,453616,CCS (Type 2),50.0,DC,1,Operational,Rapid
+266500,453617,CHAdeMO,50.0,DC,1,Operational,Rapid
+129982,181972,CCS (Type 2),120.0,DC,6,Operational,Rapid
+272784,468794,CCS (Type 2),100.0,Unknown,1,Operational,Rapid
+161832,232862,Tesla (Model S/X),22.0,AC (Three-Phase),1,Operational,Fast
+272620,468406,CCS (Type 2),75.0,DC,2,Operational,Rapid
+295979,527815,CHAdeMO,25.0,DC,1,Operational,Fast
+295979,527816,CCS (Type 2),25.0,DC,1,Operational,Fast
+190757,309359,CCS (Type 2),25.0,DC,1,Operational,Fast
+190757,309360,CHAdeMO,25.0,DC,1,Operational,Fast
+192929,313618,CHAdeMO,25.0,DC,1,Operational,Fast
+192929,313619,CCS (Type 2),25.0,DC,1,Operational,Fast
+272615,468364,CCS (Type 2),120.0,DC,2,Operational,Rapid
+272633,468442,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272633,468443,CHAdeMO,50.0,DC,1,Operational,Rapid
+272633,468444,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272633,468445,CHAdeMO,50.0,DC,1,Operational,Rapid
+311439,600130,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+150117,208432,Tesla (Model S/X),22.0,AC (Three-Phase),1,Operational,Fast
+274144,475007,CCS (Type 2),180.0,DC,3,Operational,Ultra-Rapid
+274144,475916,CHAdeMO,,DC,1,Operational,Unknown
+191957,311808,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191957,311809,CHAdeMO,50.0,DC,1,Operational,Rapid
+191955,311804,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191955,311805,CHAdeMO,50.0,DC,1,Operational,Rapid
+273356,471488,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+311438,600128,Type 2 (Socket Only),7.0,AC (Single-Phase),2,Operational,Slow
+311438,600129,Type 2 (Socket Only),7.0,AC (Single-Phase),2,Operational,Slow
+191954,311802,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191954,311803,CHAdeMO,50.0,DC,1,Operational,Rapid
+311437,600127,Type 2 (Socket Only),7.0,AC (Single-Phase),2,Operational,Slow
+156010,219595,CCS (Type 2),50.0,DC,1,Operational,Rapid
+156010,219596,CHAdeMO,50.0,DC,1,Operational,Rapid
+273905,474000,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),2,Operational,Fast
+311913,600886,Type 2 (Socket Only),11.0,AC (Three-Phase),3,Operational,Slow
+191953,311800,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191953,311801,CHAdeMO,50.0,DC,1,Operational,Rapid
+190409,308677,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),1,Operational,Fast
+190409,308678,Type 2 (Socket Only),11.0,AC (Three-Phase),1,Operational,Slow
+299904,554636,Type 2 (Socket Only),22.0,AC (Three-Phase),4,Operational,Fast
+154488,217281,CCS (Type 2),50.0,DC,2,Operational,Rapid
+154488,217282,CHAdeMO,50.0,DC,2,Operational,Rapid
+266540,453692,CCS (Type 2),50.0,DC,1,Operational,Rapid
+266540,453693,CHAdeMO,50.0,DC,1,Operational,Rapid
+266540,468476,CCS (Type 2),50.0,DC,1,Operational,Rapid
+266540,468477,CHAdeMO,50.0,DC,1,Operational,Rapid
+190407,308674,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),2,Operational,Fast
+190408,308675,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),1,Operational,Fast
+190408,308676,Type 1 (J1772),3.6,AC (Single-Phase),1,Operational,Slow
+274056,474533,CCS (Type 2),180.0,DC,1,Operational,Ultra-Rapid
+274056,474534,CHAdeMO,100.0,DC,1,Operational,Rapid
+297042,534217,CCS (Type 2),150.0,DC,1,Operational,Ultra-Rapid
+297042,534218,CHAdeMO,150.0,DC,1,Operational,Ultra-Rapid
+266538,453690,CCS (Type 2),250.0,DC,6,Operational,Ultra-Rapid
+272693,468619,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+272693,468620,CHAdeMO,50.0,DC,2,Operational,Rapid
+190406,308673,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),2,Operational,Fast
+191163,310193,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191163,310194,CHAdeMO,50.0,DC,1,Operational,Rapid
+191163,310195,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+272521,466851,CCS (Type 2),75.0,DC,1,Operational,Rapid
+272688,468601,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272688,468602,CHAdeMO,50.0,DC,1,Operational,Rapid
+272688,468603,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272688,468604,CHAdeMO,50.0,DC,1,Operational,Rapid
+191161,310189,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191161,310190,CHAdeMO,50.0,DC,1,Operational,Rapid
+191161,468494,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191161,468495,CHAdeMO,50.0,DC,1,Operational,Rapid
+272624,468412,CCS (Type 2),120.0,DC,2,Operational,Rapid
+273870,473875,CCS (Type 2),75.0,DC,2,Operational,Rapid
+204317,341383,Type 2 (Socket Only),11.0,AC (Three-Phase),4,Operational,Slow
+212646,354072,Type 2 (Socket Only),7.3,AC (Single-Phase),4,Operational,Slow
+273933,474186,Type 2 (Socket Only),7.4,AC (Single-Phase),10,Partly Operational (Mixed),Slow
+267345,455579,Type 2 (Socket Only),,Unknown,2,Operational,Unknown
+273935,474188,Type 2 (Socket Only),7.4,AC (Single-Phase),1,Operational,Slow
+191162,310191,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191162,310192,CHAdeMO,50.0,DC,1,Operational,Rapid
+191162,468420,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191162,468421,CHAdeMO,50.0,DC,1,Operational,Rapid
+474457,796326,CCS (Type 2),150.0,Unknown,1,Operational,Ultra-Rapid
+210903,351510,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),2,Operational,Fast
+210904,351511,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),2,Operational,Fast
+265390,450394,CCS (Type 2),50.0,DC,1,Operational,Rapid
+265390,450395,CHAdeMO,50.0,DC,1,Operational,Rapid
+265390,468478,CCS (Type 2),50.0,DC,1,Operational,Rapid
+265390,468479,CHAdeMO,50.0,DC,1,Operational,Rapid
+170607,260461,CCS (Type 2),300.0,DC,6,Operational,Ultra-Rapid
+273428,471847,CCS (Type 2),75.0,DC,2,Operational,Rapid
+168913,273918,Unknown,,Unknown,1,Operational,Unknown
+191394,310755,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191394,310756,CHAdeMO,50.0,DC,1,Operational,Rapid
+190055,307914,Type 2 (Tethered Connector) ,8.0,AC (Single-Phase),2,Operational,Slow
+190053,307912,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+272627,468416,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272627,468417,CHAdeMO,50.0,DC,1,Operational,Rapid
+272627,468418,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272627,468419,CHAdeMO,50.0,DC,1,Operational,Rapid
+190041,307880,Type 2 (Socket Only),12.0,AC (Three-Phase),6,Operational,Slow
+272622,468409,CCS (Type 2),50.0,DC,2,Operational,Rapid
+190054,307913,Type 2 (Socket Only),9.0,Unknown,2,Operational,Slow
+278525,481320,CCS (Type 2),,DC,1,Operational,Unknown
+266872,454544,CCS (Type 2),120.0,DC,2,Operational,Rapid
+298207,544263,Unknown,,Unknown,1,Operational,Unknown
+298208,544264,CCS (Type 2),,AC (Single-Phase),1,Operational,Unknown
+272637,468458,CCS (Type 2),150.0,DC,2,Operational,Ultra-Rapid
+272637,468459,CCS (Type 2),150.0,DC,2,Operational,Ultra-Rapid
+128195,179395,Type 1 (J1772),,AC (Single-Phase),2,Operational,Unknown
+128195,179396,Tesla (Model S/X),,Unknown,1,Unknown,Unknown
+128195,307938,Type 2 (Socket Only),7.0,Unknown,3,Operational,Slow
+191164,310196,CHAdeMO,50.0,DC,1,Operational,Rapid
+191164,310197,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272686,468593,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272686,468594,CHAdeMO,50.0,DC,1,Operational,Rapid
+272686,468595,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272686,468596,CHAdeMO,50.0,DC,1,Operational,Rapid
+272634,468446,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272634,468447,CHAdeMO,50.0,DC,1,Operational,Rapid
+272634,468448,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272634,468449,CHAdeMO,50.0,DC,1,Operational,Rapid
+272689,468605,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272689,468606,CHAdeMO,50.0,DC,1,Operational,Rapid
+311308,599881,CCS (Type 2),22.0,AC (Three-Phase),3,Operational,Fast
+54547,68836,Tesla (Model S/X),7.6,AC (Single-Phase),2,Operational,Slow
+55007,69501,Tesla (Model S/X),7.6,AC (Single-Phase),2,Operational,Slow
+272694,468621,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272694,468622,CHAdeMO,50.0,DC,1,Operational,Rapid
+272694,468623,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272694,468624,CHAdeMO,50.0,DC,1,Operational,Rapid
+272632,468438,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272632,468439,CHAdeMO,50.0,DC,1,Operational,Rapid
+272632,468440,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272632,468441,CHAdeMO,50.0,DC,1,Operational,Rapid
+272613,468356,CCS (Type 2),22.0,DC,1,Operational,Fast
+272613,468357,CHAdeMO,22.0,DC,1,Operational,Fast
+191165,310198,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191165,310199,CHAdeMO,50.0,DC,1,Operational,Rapid
+191165,468428,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191165,468429,CHAdeMO,50.0,DC,1,Operational,Rapid
+272673,468560,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272673,468561,CHAdeMO,50.0,DC,1,Operational,Rapid
+272673,468562,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272673,468563,CHAdeMO,50.0,DC,1,Operational,Rapid
+193048,313853,CCS (Type 2),50.0,DC,1,Operational,Rapid
+193048,313854,CHAdeMO,50.0,DC,1,Operational,Rapid
+193048,468576,CCS (Type 2),50.0,DC,1,Operational,Rapid
+193048,468577,CHAdeMO,50.0,DC,1,Operational,Rapid
+273427,471846,CCS (Type 2),75.0,DC,2,Operational,Rapid
+272614,468358,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272614,468359,CHAdeMO,22.0,DC,1,Operational,Fast
+272614,468360,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272614,468361,CHAdeMO,50.0,DC,1,Operational,Rapid
+272614,468362,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+272614,468363,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+150024,208301,Tesla (Model S/X),17.0,AC (Three-Phase),1,Operational,Slow
+272616,468393,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+272616,468394,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272616,468395,CHAdeMO,50.0,DC,1,Operational,Rapid
+191062,309952,CCS (Type 2),165.0,DC,1,Operational,Ultra-Rapid
+190875,309591,CCS (Type 2),25.0,DC,1,Operational,Fast
+190875,309592,CHAdeMO,25.0,DC,1,Operational,Fast
+272630,468430,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272630,468431,CHAdeMO,50.0,DC,1,Operational,Rapid
+272630,468432,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272630,468433,CHAdeMO,50.0,DC,1,Operational,Rapid
+272619,468398,CCS (Type 2),25.0,DC,1,Operational,Fast
+272619,468399,CHAdeMO,25.0,DC,1,Operational,Fast
+272619,468400,CCS (Type 2),25.0,DC,1,Operational,Fast
+272619,468401,CHAdeMO,25.0,DC,1,Operational,Fast
+272619,468402,CCS (Type 2),25.0,DC,1,Operational,Fast
+272619,468403,CHAdeMO,25.0,DC,1,Operational,Fast
+272619,468404,CCS (Type 2),25.0,DC,1,Operational,Fast
+272619,468405,CHAdeMO,25.0,DC,1,Operational,Fast
+192687,313199,CCS (Type 2),25.0,DC,1,Operational,Fast
+192687,313200,CHAdeMO,25.0,DC,1,Operational,Fast
+157463,226821,Type 2 (Socket Only),7.0,AC (Single-Phase),2,Operational,Slow
+157457,226813,Type 2 (Socket Only),7.0,AC (Single-Phase),1,Operational,Slow
+272641,468480,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272641,468481,CHAdeMO,50.0,DC,1,Operational,Rapid
+272641,468482,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272641,468483,CHAdeMO,50.0,DC,1,Operational,Rapid
+272684,468585,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272684,468586,CHAdeMO,50.0,DC,1,Operational,Rapid
+272684,468587,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272684,468588,CHAdeMO,50.0,DC,1,Operational,Rapid
+272618,468397,CCS (Type 2),120.0,DC,2,Operational,Rapid
+190417,308692,CCS (Type 2),25.0,DC,1,Operational,Fast
+190417,308693,CHAdeMO,25.0,DC,1,Operational,Fast
+272617,468396,CCS (Type 2),120.0,DC,2,Operational,Rapid
+273436,471861,CCS (Type 2),75.0,DC,1,Operational,Rapid
+273436,471862,CHAdeMO,75.0,DC,1,Operational,Rapid
+272700,468646,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272700,468647,CHAdeMO,50.0,DC,1,Operational,Rapid
+272700,468648,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272700,468649,CHAdeMO,50.0,DC,1,Operational,Rapid
+308738,592156,CCS (Type 2),250.0,DC,6,Operational,Ultra-Rapid
+191160,310187,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191160,310188,CHAdeMO,50.0,DC,1,Operational,Rapid
+191160,468546,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191160,468547,CHAdeMO,50.0,DC,1,Operational,Rapid
+157456,226812,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+191280,310454,CCS (Type 2),250.0,DC,0,Operational,Ultra-Rapid
+191052,309934,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+191052,466849,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+272635,468450,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272635,468451,CHAdeMO,50.0,DC,1,Operational,Rapid
+272635,468452,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272635,468453,CHAdeMO,50.0,DC,1,Operational,Rapid
+460473,774722,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+273904,473999,Type 2 (Socket Only),7.0,AC (Single-Phase),6,Operational,Slow
+299879,554274,CCS (Type 2),75.0,DC,3,Operational,Rapid
+299879,554275,CHAdeMO,65.0,DC,1,Operational,Rapid
+266501,453618,CCS (Type 2),250.0,DC,12,Operational,Ultra-Rapid
+161843,232888,CCS (Type 2),50.0,DC,1,Operational,Rapid
+161843,232889,CHAdeMO,50.0,DC,1,Operational,Rapid
+279180,484084,CCS (Type 2),150.0,DC,6,Operational,Ultra-Rapid
+279180,484085,CHAdeMO,50.0,DC,3,Operational,Rapid
+279179,484082,CCS (Type 2),150.0,DC,6,Operational,Ultra-Rapid
+279179,484083,CHAdeMO,100.0,DC,3,Operational,Rapid
+479817,805584,CCS (Type 2),150.0,DC,4,Operational,Ultra-Rapid
+272496,466691,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272496,466692,CHAdeMO,50.0,DC,1,Operational,Rapid
+272496,466693,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272496,466694,CHAdeMO,50.0,DC,1,Operational,Rapid
+479816,805583,CCS (Type 2),180.0,DC,10,Operational,Ultra-Rapid
+131881,184547,Type 1 (J1772),7.2,AC (Single-Phase),2,Operational,Slow
+131881,262480,Type 2 (Tethered Connector) ,7.2,AC (Single-Phase),2,Operational,Slow
+131895,184563,Tesla (Model S/X),7.2,AC (Single-Phase),2,Partly Operational (Mixed),Slow
+171647,262478,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+171647,262479,CHAdeMO,100.0,DC,2,Operational,Rapid
+131563,184137,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Not Operational,Fast
+170985,261237,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+460474,774723,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+273425,471844,CCS (Type 2),75.0,DC,2,Operational,Rapid
+131610,184191,CCS (Type 2),180.0,DC,1,Operational,Ultra-Rapid
+131610,184192,CCS (Type 2),180.0,DC,1,Planned For Future Date,Ultra-Rapid
+131610,184296,Type I (AS 3112),3.45,AC (Single-Phase),1,Operational,Slow
+131841,774854,Unknown,,Unknown,1,Operational,Unknown
+235461,388382,CCS (Type 2),50.0,DC,1,Operational,Rapid
+235461,388383,CHAdeMO,50.0,DC,1,Operational,Rapid
+235461,466695,CCS (Type 2),50.0,DC,1,Operational,Rapid
+235461,466696,CCS (Type 2),,DC,1,Operational,Unknown
+191177,310228,CCS (Type 2),150.0,DC,1,Operational,Ultra-Rapid
+191177,310229,CHAdeMO,50.0,DC,2,Operational,Rapid
+191177,310268,CCS (Type 2),75.0,Unknown,1,Operational,Rapid
+171646,262477,CCS (Type 2),250.0,DC,6,Operational,Ultra-Rapid
+131564,184138,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+460472,774721,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+161845,232892,CCS (Type 2),50.0,DC,1,Not Operational,Rapid
+161845,232893,CHAdeMO,50.0,DC,1,Not Operational,Rapid
+190502,308869,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),2,Operational,Fast
+191467,310917,Type 2 (Socket Only),4.8,AC (Single-Phase),2,Operational,Slow
+191467,466848,Type 2 (Socket Only),4.8,AC (Single-Phase),2,Operational,Slow
+266620,453865,CCS (Type 2),250.0,DC,6,Operational,Ultra-Rapid
+238124,391676,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+238124,391677,CHAdeMO,350.0,DC,2,Operational,Ultra-Rapid
+238124,466705,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+238124,466706,CHAdeMO,350.0,DC,1,Operational,Ultra-Rapid
+161844,232890,CCS (Type 2),50.0,DC,5,Operational,Rapid
+161844,232891,CHAdeMO,50.0,DC,1,Operational,Rapid
+60564,76745,Type 1 (J1772),7.2,AC (Single-Phase),1,Operational,Slow
+238125,391678,CCS (Type 2),75.0,DC,1,Operational,Rapid
+238125,391679,CHAdeMO,75.0,DC,1,Operational,Rapid
+238126,391680,CCS (Type 2),75.0,DC,1,Operational,Rapid
+238126,391681,CHAdeMO,75.0,DC,1,Operational,Rapid
+190706,309295,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190706,309296,CHAdeMO,50.0,DC,1,Operational,Rapid
+209950,349455,CHAdeMO,75.0,DC,2,Operational,Rapid
+209950,349456,CCS (Type 2),75.0,DC,2,Operational,Rapid
+157566,226994,CCS (Type 2),50.0,DC,1,Operational,Rapid
+157566,226995,CHAdeMO,50.0,DC,1,Operational,Rapid
+272603,468332,Type 2 (Socket Only),7.0,AC (Single-Phase),1,Operational,Slow
+480613,806670,CCS (Type 2),150.0,DC,2,Operational,Ultra-Rapid
+297730,540385,Type 2 (Socket Only),22.0,AC (Three-Phase),8,Operational,Fast
+190003,307780,CCS (Type 2),210.0,DC,2,Operational,Ultra-Rapid
+190003,307781,CCS (Type 2),210.0,DC,2,Operational,Ultra-Rapid
+189982,307737,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),1,Operational,Fast
+189983,307738,Type 2 (Tethered Connector) ,7.0,AC (Single-Phase),1,Operational,Slow
+296038,527936,CCS (Type 2),75.0,DC,2,Operational,Rapid
+308265,589291,CCS (Type 2),250.0,DC,12,Operational,Ultra-Rapid
+190498,308860,Type 2 (Socket Only),7.2,AC (Three-Phase),2,Operational,Slow
+190498,308861,Type I (AS 3112),3.6,AC (Single-Phase),1,Operational,Slow
+489555,827344,CCS (Type 2),60.0,DC,2,Operational,Rapid
+272500,466713,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272500,466714,CHAdeMO,50.0,DC,1,Operational,Rapid
+307990,587609,CCS (Type 2),50.0,DC,4,Operational,Rapid
+296045,527950,CCS (Type 2),250.0,DC,12,Operational,Ultra-Rapid
+190410,308679,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),1,Operational,Fast
+190005,307782,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190005,307783,CHAdeMO,50.0,DC,1,Operational,Rapid
+273903,473998,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),4,Operational,Fast
+461335,776100,CCS (Type 2),300.0,DC,12,Operational,Ultra-Rapid
+471033,791138,CCS (Type 2),60.0,DC,2,Operational,Rapid
+190351,308556,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+190351,308557,CHAdeMO,,DC,2,Operational,Unknown
+300153,557224,CCS (Type 2),250.0,DC,6,Operational,Ultra-Rapid
+306016,579761,CCS (Type 2),25.0,DC,1,Operational,Fast
+306016,579762,CHAdeMO,25.0,DC,1,Operational,Fast
+306018,579764,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+306017,579763,Type 2 (Socket Only),7.0,AC (Single-Phase),1,Operational,Slow
+190668,309212,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190668,309213,CHAdeMO,50.0,DC,1,Operational,Rapid
+190669,309214,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190669,309215,CHAdeMO,50.0,DC,1,Operational,Rapid
+307767,587097,Type 2 (Socket Only),22.0,AC (Three-Phase),4,Operational,Fast
+190358,308568,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190358,308569,CHAdeMO,50.0,DC,1,Operational,Rapid
+307768,587098,Type 2 (Socket Only),22.0,AC (Three-Phase),4,Operational,Fast
+191958,311810,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191958,311811,CHAdeMO,50.0,DC,1,Operational,Rapid
+191956,311806,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191956,311807,CHAdeMO,50.0,DC,1,Operational,Rapid
+475513,798516,Unknown,,Unknown,1,Operational,Unknown
+126130,176775,CHAdeMO,50.0,DC,1,Operational,Rapid
+126130,176776,CCS (Type 2),50.0,DC,1,Operational,Rapid
+306013,579758,CCS (Type 2),250.0,DC,6,Operational,Ultra-Rapid
+306014,579759,CCS (Type 2),50.0,DC,2,Operational,Rapid
+306015,579760,CCS (Type 2),24.0,DC,1,Operational,Fast
+190915,309684,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190915,309685,CHAdeMO,50.0,DC,1,Operational,Rapid
+300154,557225,CCS (Type 2),250.0,DC,12,Operational,Ultra-Rapid
+210894,351489,CHAdeMO,50.0,DC,1,Operational,Rapid
+210894,351490,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190359,308570,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190359,308571,CHAdeMO,50.0,DC,1,Operational,Rapid
+296044,527949,CCS (Type 2),250.0,DC,12,Operational,Ultra-Rapid
+312994,603094,Type 2 (Socket Only),22.0,Unknown,2,Operational,Fast
+312994,603095,Type 2 (Socket Only),22.0,Unknown,2,Operational,Fast
+312994,603096,Type 2 (Socket Only),22.0,Unknown,2,Operational,Fast
+312994,603097,Type 2 (Socket Only),22.0,Unknown,2,Operational,Fast
+312994,603098,Type 2 (Socket Only),22.0,Unknown,2,Operational,Fast
+272571,467066,Type 2 (Socket Only),7.0,AC (Single-Phase),1,Operational,Slow
+272571,467067,Type 2 (Socket Only),7.0,AC (Single-Phase),1,Operational,Slow
+272571,467068,Type 2 (Socket Only),7.0,AC (Single-Phase),1,Operational,Slow
+272571,467069,Type 2 (Socket Only),7.0,AC (Single-Phase),1,Operational,Slow
+471034,791139,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+190861,309558,CCS (Type 2),50.0,DC,2,Operational,Rapid
+190861,309559,CHAdeMO,50.0,DC,2,Operational,Rapid
+190362,308575,CHAdeMO,50.0,DC,1,Operational,Rapid
+190362,308576,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+190362,460827,CCS (Type 2),50.0,DC,1,Operational,Rapid
+300463,559430,Type 2 (Tethered Connector) ,7.0,AC (Single-Phase),1,Operational,Slow
+191183,310254,CCS (Type 2),50.0,DC,1,Operational,Rapid
+191183,310255,CHAdeMO,50.0,DC,1,Operational,Rapid
+487893,822487,CCS (Type 2),270.0,DC,8,Operational,Ultra-Rapid
+235054,387653,Type 2 (Tethered Connector) ,22.0,AC (Single-Phase),3,Operational,Fast
+279052,483351,Type 2 (Socket Only),22.0,AC (Three-Phase),8,Operational,Fast
+279051,483350,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),3,Operational,Fast
+52844,65768,Tesla (Model S/X),3.0,AC (Single-Phase),2,Unknown,Slow
+266767,454224,CHAdeMO,75.0,DC,1,Operational,Rapid
+266767,454225,CCS (Type 2),75.0,DC,1,Operational,Rapid
+272708,468671,CCS (Type 2),120.0,DC,1,Operational,Rapid
+193937,315798,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+193937,315800,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+193937,471046,CCS (Type 2),60.0,DC,2,Operational,Rapid
+161831,232861,Type 2 (Socket Only),22.0,AC (Single-Phase),2,Operational,Fast
+161831,466917,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+193903,315726,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+193903,315727,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+193903,315728,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+193903,315729,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+193904,315730,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+193904,315731,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+193904,315732,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+193904,315733,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+272675,468568,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272675,468569,CHAdeMO,50.0,DC,1,Operational,Rapid
+272675,468570,CCS (Type 2),50.0,DC,1,Operational,Rapid
+272675,468571,CHAdeMO,50.0,DC,1,Operational,Rapid
+266586,453800,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+266586,453801,CHAdeMO,350.0,DC,2,Operational,Ultra-Rapid
+148545,206275,CCS (Type 2),50.0,DC,2,Partly Operational (Mixed),Rapid
+148545,206294,CHAdeMO,50.0,DC,2,Operational,Rapid
+297859,541791,CCS (Type 2),250.0,DC,12,Operational,Ultra-Rapid
+260185,437627,Type 2 (Tethered Connector) ,7.2,AC (Single-Phase),2,Not Operational,Slow
+273225,471058,CCS (Type 2),24.0,DC,1,Operational,Fast
+273225,471059,CHAdeMO,24.0,DC,1,Operational,Fast
+172919,264533,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+172919,264534,CCS (Type 2),50.0,DC,1,Operational,Rapid
+172919,264535,CHAdeMO,50.0,DC,1,Operational,Rapid
+480188,806101,CCS (Type 2),4.0,DC,1,Operational,Slow
+161993,233151,CCS (Type 2),50.0,DC,1,Operational,Rapid
+161993,257779,CHAdeMO,50.0,DC,1,Operational,Rapid
+175694,272808,Unknown,13.3,AC (Three-Phase),1,Operational,Slow
+460625,774963,CCS (Type 2),250.0,DC,12,Operational,Ultra-Rapid
+172652,263993,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+172652,309294,CHAdeMO,100.0,Unknown,2,Operational,Rapid
+460617,774952,CCS (Type 2),250.0,DC,8,Operational,Ultra-Rapid
+172921,264538,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+172921,264539,CHAdeMO,100.0,DC,2,Operational,Rapid
+172920,264536,CCS (Type 2),50.0,DC,2,Operational,Rapid
+172920,264537,CHAdeMO,50.0,DC,2,Operational,Rapid
+480398,806378,CCS (Type 2),250.0,DC,1,Operational,Ultra-Rapid
+148118,205626,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+148118,466920,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+148118,466921,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+148118,466922,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+148118,466923,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+148118,466924,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+273195,470929,CCS (Type 2),50.0,DC,1,Operational,Rapid
+273195,470930,CHAdeMO,50.0,DC,1,Operational,Rapid
+190225,308311,CCS (Type 2),84.0,DC,2,Operational,Rapid
+190225,308312,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190225,308314,CHAdeMO,50.0,DC,1,Operational,Rapid
+72049,103322,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),1,Operational,Fast
+461814,776894,Type 2 (Tethered Connector) ,,Unknown,2,Operational,Unknown
+190394,308652,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190394,308653,CHAdeMO,50.0,DC,1,Operational,Rapid
+171658,262496,Type 2 (Socket Only),22.0,AC (Three-Phase),2,Operational,Fast
+273220,471049,CCS (Type 2),75.0,DC,1,Operational,Rapid
+273220,471050,CHAdeMO,63.0,DC,1,Operational,Rapid
+295994,527842,CCS (Type 2),300.0,DC,2,Operational,Ultra-Rapid
+295994,527843,CCS (Type 2),87.0,DC,1,Operational,Rapid
+295994,527844,CHAdeMO,87.0,DC,1,Operational,Rapid
+295994,527845,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+312274,601676,CCS (Type 2),250.0,DC,12,Operational,Ultra-Rapid
+266499,453614,CCS (Type 2),50.0,DC,1,Operational,Rapid
+266499,453615,CHAdeMO,50.0,DC,1,Operational,Rapid
+260392,438070,CCS (Type 2),50.0,Unknown,2,Unknown,Rapid
+260392,438071,CHAdeMO,50.0,Unknown,2,Unknown,Rapid
+460216,774237,CCS (Type 2),22.0,AC (Three-Phase),1,Operational,Fast
+171146,261547,CCS (Type 2),120.0,DC,4,Operational,Rapid
+460280,774332,CCS (Type 2),250.0,DC,12,Operational,Ultra-Rapid
+190224,308307,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+190224,308308,CHAdeMO,350.0,DC,2,Operational,Ultra-Rapid
+190393,308650,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190393,308651,CHAdeMO,50.0,DC,1,Operational,Rapid
+311704,600537,CCS (Type 2),250.0,DC,15,Operational,Ultra-Rapid
+474459,796339,CCS (Type 2),300.0,DC,1,Operational,Ultra-Rapid
+474459,796340,CCS (Type 2),300.0,DC,1,Operational,Ultra-Rapid
+273433,471855,CCS (Type 2),75.0,DC,1,Operational,Rapid
+273433,471856,CHAdeMO,75.0,DC,1,Operational,Rapid
+172852,264405,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+172852,264406,CHAdeMO,100.0,DC,2,Operational,Rapid
+135414,189717,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+135413,189716,Type 2 (Socket Only),22.0,AC (Three-Phase),1,Operational,Fast
+190392,308648,CCS (Type 2),350.0,DC,2,Operational,Ultra-Rapid
+190392,308649,CHAdeMO,350.0,DC,2,Operational,Ultra-Rapid
+488761,825061,Type 2 (Socket Only),7.0,AC (Single-Phase),1,Operational,Slow
+273206,471018,Type 2 (Tethered Connector) ,22.0,AC (Three-Phase),3,Operational,Fast
+79311,113938,CCS (Type 2),120.0,DC,6,Operational,Rapid
+274592,476337,Type 2 (Socket Only),7.0,AC (Single-Phase),2,Operational,Slow
+460615,774948,CCS (Type 2),250.0,DC,4,Operational,Ultra-Rapid
+170824,261015,CCS (Type 2),50.0,DC,1,Operational,Rapid
+170824,261016,CHAdeMO,50.0,DC,1,Operational,Rapid
+480135,806026,CCS (Type 2),,DC,2,Operational,Unknown
+480135,806027,CHAdeMO,,DC,2,Operational,Unknown
+266480,453563,CCS (Type 2),70.0,DC,1,Operational,Rapid
+266480,453564,CHAdeMO,50.0,DC,1,Operational,Rapid
+190683,309240,CCS (Type 2),50.0,DC,1,Operational,Rapid
+190683,309241,CHAdeMO,50.0,DC,1,Operational,Rapid
